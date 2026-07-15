@@ -1,99 +1,227 @@
 <h1 align="center">Hi 👋, I'm Veeresh Pasare</h1>
-<h3 align="center">Frontend Developer | Aspiring Full Stack Developer | Java & DSA Enthusiast</h3>
+
+<h3 align="center">
+Full Stack Web Developer • MERN Stack Enthusiast • Java & DSA Learner
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Learning+Full+Stack+Development;Java+%7C+React+%7C+JavaScript;Always+Learning+New+Things" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer;MERN+Stack+Enthusiast;Java+%7C+DSA+Learner;Open+Source+Contributor;Always+Learning+New+Things+🚀" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Veereshp984&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 ---
 
-## 🚀 About Me
+# 👨‍💻 About Me
 
-- 🎓 Final Year B.Tech Student (AI & Data Science)
-- 💻 Passionate about Web Development
-- 🌱 Currently learning **React, Node.js, Express.js and MongoDB**
-- 📚 Solving Data Structures & Algorithms using **Java**
-- 🤝 Looking to contribute to **Open Source Projects**
-- 🎯 Goal: Become a Full Stack Developer
-- ⚡ Fun Fact: I enjoy building projects and learning new technologies.
+🎓 Final Year B.Tech Student in Artificial Intelligence & Data Science
+
+💻 Passionate about building scalable, user-friendly web applications.
+
+🌱 Currently learning:
+
+- Node.js
+- Express.js
+- MongoDB
+- System Design
+- Data Structures & Algorithms (Java)
+
+🤝 Looking to collaborate on Open Source Projects.
+
+🚀 Goal: Become a Full Stack Software Engineer.
+
+📍 India
+
+📧 **Email:** **pasareveeresh0908@gmail.com**
 
 ---
 
-## 🛠️ Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,html,css" />
-</p>
+# 🛠 Tech Stack
 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,bootstrap" />
 </p>
 
-### Backend (Learning)
+### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+</p>
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,javascript" />
 </p>
 
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
 </p>
 
 ---
 
-## 📌 Current Focus
-
-- 🌐 Full Stack Web Development
-- ⚛️ React Ecosystem
-- 🟢 Node.js & Express
-- 🍃 MongoDB
-- ☕ Java & DSA
-- 🚀 Open Source Contributions
-
----
-
-## 📂 Featured Projects
-
-### 🌦️ Weather & AQI Dashboard
-Real-time Weather and Air Quality application built using React and APIs.
-
-### ❤️ Health Monitoring Dashboard
-Responsive dashboard for monitoring health metrics using React and Chart.js.
-
-### 💰 Expense Tracker
-Track income and expenses with JavaScript.
-
----
-
-## 📊 GitHub Stats
+# 🏆 GitHub Trophies
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Veereshp984&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Veereshp984&theme=tokyonight"/>
-
+<img src="https://github-profile-trophy.vercel.app/?username=Veereshp984&theme=algolia&no-frame=true&margin-w=15&row=1&column=6"/>
 </p>
 
 ---
 
-## 📈 Most Used Languages
+# 🚀 Featured Projects
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Veereshp984&layout=compact&theme=tokyonight"/>
-</p>
+## 🏢 Employee Management System
+
+A React-based employee management application with dedicated Admin and Employee dashboards.
+
+**Key Features**
+
+- Admin Dashboard
+- Employee Dashboard
+- Login Authentication
+- Task Assignment
+- Task Tracking
+- LocalStorage Data Persistence
+
+**Tech Stack**
+
+`React` • `JavaScript` • `Tailwind CSS`
+
+🔗 Repository:
+**https://github.com/Veereshp984/Employee-management-system**
 
 ---
 
-## 🌐 Connect With Me
+## 🏦 Bank Transaction System
 
-<p>
+A secure banking backend built using Node.js, Express.js, and MongoDB.
+
+**Key Features**
+
+- User Authentication
+- Deposit & Withdraw Money
+- Fund Transfers
+- Transaction History
+- REST APIs
+
+**Tech Stack**
+
+`Node.js` • `Express.js` • `MongoDB`
+
+🔗 Repository:
+**https://github.com/Veereshp984/Bank-transaction-System**
+
+---
+
+## 📚 Learning Management System (LMS)
+
+A full-stack learning platform with authentication and progress tracking.
+
+**Key Features**
+
+- User Registration & Login
+- Course Dashboard
+- YouTube Course Integration
+- Lesson Locking
+- Progress Tracking
+
+**Tech Stack**
+
+`React` • `Node.js` • `Express.js` • `MongoDB`
+
+🔗 Repository:
+**https://github.com/Veereshp984/LMS**
+
+---
+
+## 💻 macOS Portfolio
+
+An interactive macOS-inspired portfolio built with React.
+
+**Key Features**
+
+- Desktop Interface
+- Draggable Windows
+- Dock Navigation
+- Resume Window
+- Spotify Window
+- Project Gallery
+
+**Tech Stack**
+
+`React` • `Vite` • `CSS`
+
+🔗 Repository:
+**https://github.com/Veereshp984/Mac-Os-project**
+
+---
+
+## 💼 Job Notification Tracker
+
+A platform for organizing and tracking job applications.
+
+**Key Features**
+
+- Save Job Opportunities
+- Company Details
+- Track Application Status
+- Organized Dashboard
+
+**Tech Stack**
+
+`React` • `Node.js` • `MongoDB`
+
+🔗 Repository:
+**https://github.com/Veereshp984/Job-Notification-Tracker**
+
+---
+
+## 🎬 CinePeek
+
+A movie discovery application powered by a movie API.
+
+**Key Features**
+
+- Search Movies
+- Browse Popular Movies
+- Movie Details
+- Responsive Design
+
+**Tech Stack**
+
+`React` • `Movie API`
+
+🔗 Repository:
+**https://github.com/Veereshp984/CinePeek**
+
+---
+
+# 📚 Currently Learning
+
+- Advanced React
+- Backend Development
+- Authentication & Authorization
+- MongoDB Aggregation
+- System Design
+- Java DSA
+
+---
+
+# 🤝 Open Source
+
+I'm actively looking to contribute to open-source projects and collaborate with developers while improving my skills in Full Stack Development.
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
 <a href="https://github.com/Veereshp984">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
@@ -109,12 +237,10 @@ Track income and expenses with JavaScript.
 
 ---
 
-## 🐍 Contribution Snake
+<div align="center">
 
-![Snake animation](https://github.com/Veereshp984/Veereshp984/blob/output/github-contribution-grid-snake.svg)
+### ⭐ Thanks for visiting my profile!
 
----
+*"Code. Learn. Build. Repeat."* 🚀
 
-<p align="center">
-⭐ Thanks for visiting my profile! Have a great day! ⭐
-</p>
+</div>
