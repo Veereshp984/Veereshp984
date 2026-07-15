@@ -8,17 +8,13 @@ Full Stack Web Developer • MERN Stack Enthusiast • Java & DSA Learner
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer;MERN+Stack+Enthusiast;Java+%7C+DSA+Learner;Open+Source+Contributor;Always+Learning+New+Things+🚀" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Veereshp984&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
-</p>
-
 ---
 
 # 👨‍💻 About Me
 
-🎓 Final Year B.Tech Student in Artificial Intelligence & Data Science
+🎓 Final Year B.Tech Student in Artificial Intelligence & Data Science.
 
-💻 Passionate about building scalable, user-friendly web applications.
+💻 Passionate about building scalable, user-friendly Full Stack Web Applications.
 
 🌱 Currently learning:
 
@@ -26,11 +22,11 @@ Full Stack Web Developer • MERN Stack Enthusiast • Java & DSA Learner
 - Express.js
 - MongoDB
 - System Design
-- Data Structures & Algorithms (Java)
+- Data Structures & Algorithms using Java
 
 🤝 Looking to collaborate on Open Source Projects.
 
-🚀 Goal: Become a Full Stack Software Engineer.
+🚀 Goal: Become a Software Engineer and contribute to impactful products.
 
 📍 India
 
@@ -38,38 +34,30 @@ Full Stack Web Developer • MERN Stack Enthusiast • Java & DSA Learner
 
 ---
 
-# 🛠 Tech Stack
+# 🛠️ Tech Stack
 
 ### Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,bootstrap" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,bootstrap" />
 </p>
 
 ### Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
 </p>
 
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,javascript" />
+<img src="https://skillicons.dev/icons?i=java,javascript" />
 </p>
 
 ### Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Veereshp984&theme=algolia&no-frame=true&margin-w=15&row=1&column=6"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
 </p>
 
 ---
@@ -78,13 +66,13 @@ Full Stack Web Developer • MERN Stack Enthusiast • Java & DSA Learner
 
 ## 🏢 Employee Management System
 
-A React-based employee management application with dedicated Admin and Employee dashboards.
+A React-based employee management platform with dedicated Admin and Employee dashboards.
 
-**Key Features**
+### Features
 
+- Secure Login Authentication
 - Admin Dashboard
 - Employee Dashboard
-- Login Authentication
 - Task Assignment
 - Task Tracking
 - LocalStorage Data Persistence
@@ -93,29 +81,30 @@ A React-based employee management application with dedicated Admin and Employee 
 
 `React` • `JavaScript` • `Tailwind CSS`
 
-🔗 Repository:
-**https://github.com/Veereshp984/Employee-management-system**
+🔗 **Repository:**  
+https://github.com/Veereshp984/Employee-management-system
 
 ---
 
 ## 🏦 Bank Transaction System
 
-A secure banking backend built using Node.js, Express.js, and MongoDB.
+A secure backend banking application built using Node.js, Express.js, and MongoDB.
 
-**Key Features**
+### Features
 
 - User Authentication
-- Deposit & Withdraw Money
-- Fund Transfers
+- Deposit Money
+- Withdraw Money
+- Fund Transfer
 - Transaction History
-- REST APIs
+- Secure REST APIs
 
 **Tech Stack**
 
 `Node.js` • `Express.js` • `MongoDB`
 
-🔗 Repository:
-**https://github.com/Veereshp984/Bank-transaction-System**
+🔗 **Repository:**  
+https://github.com/Veereshp984/Bank-transaction-System
 
 ---
 
@@ -123,82 +112,83 @@ A secure banking backend built using Node.js, Express.js, and MongoDB.
 
 A full-stack learning platform with authentication and progress tracking.
 
-**Key Features**
+### Features
 
 - User Registration & Login
 - Course Dashboard
 - YouTube Course Integration
-- Lesson Locking
-- Progress Tracking
+- Lesson Progress Tracking
+- Prerequisite-Based Learning
 
 **Tech Stack**
 
 `React` • `Node.js` • `Express.js` • `MongoDB`
 
-🔗 Repository:
-**https://github.com/Veereshp984/LMS**
+🔗 **Repository:**  
+https://github.com/Veereshp984/LMS
 
 ---
 
 ## 💻 macOS Portfolio
 
-An interactive macOS-inspired portfolio built with React.
+A macOS-inspired interactive portfolio built with React and Vite.
 
-**Key Features**
+### Features
 
 - Desktop Interface
 - Draggable Windows
 - Dock Navigation
 - Resume Window
 - Spotify Window
-- Project Gallery
+- Project Showcase
 
 **Tech Stack**
 
 `React` • `Vite` • `CSS`
 
-🔗 Repository:
-**https://github.com/Veereshp984/Mac-Os-project**
+🔗 **Repository:**  
+https://github.com/Veereshp984/Mac-Os-project
 
 ---
 
 ## 💼 Job Notification Tracker
 
-A platform for organizing and tracking job applications.
+A platform to organize and monitor job applications.
 
-**Key Features**
+### Features
 
 - Save Job Opportunities
-- Company Details
 - Track Application Status
-- Organized Dashboard
+- Company Information
+- Dashboard Management
 
 **Tech Stack**
 
 `React` • `Node.js` • `MongoDB`
 
-🔗 Repository:
-**https://github.com/Veereshp984/Job-Notification-Tracker**
+🔗 **Repository:**  
+https://github.com/Veereshp984/Job-Notification-Tracker
 
 ---
 
 ## 🎬 CinePeek
 
-A movie discovery application powered by a movie API.
+A movie discovery application powered by a Movie API.
 
-**Key Features**
+### Features
 
 - Search Movies
 - Browse Popular Movies
-- Movie Details
+- View Ratings
+- Detailed Movie Information
 - Responsive Design
 
 **Tech Stack**
 
 `React` • `Movie API`
 
-🔗 Repository:
-**https://github.com/Veereshp984/CinePeek**
+🔗 **Repository:**  
+https://github.com/Veereshp984/CinePeek
 
 ---
 
@@ -208,6 +198,7 @@ A movie discovery application powered by a movie API.
 - Backend Development
 - Authentication & Authorization
 - MongoDB Aggregation
+- REST API Design
 - System Design
 - Java DSA
 
@@ -215,18 +206,18 @@ A movie discovery application powered by a movie API.
 
 # 🤝 Open Source
 
-I'm actively looking to contribute to open-source projects and collaborate with developers while improving my skills in Full Stack Development.
+I'm actively looking to contribute to open-source projects, collaborate with developers, and continue improving my Full Stack Development skills.
 
 ---
 
 # 🌐 Connect With Me
 
 <p align="left">
-<a href="https://github.com/Veereshp984">
+<a href="https://github.com/Veereshp984" target="_blank">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
-<a href="https://www.linkedin.com/in/veeresh-pasare">
+<a href="YOUR_LINKEDIN_URL" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
@@ -239,8 +230,8 @@ I'm actively looking to contribute to open-source projects and collaborate with 
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+### 💡 "First, solve the problem. Then, write the code."
 
-*"Code. Learn. Build. Repeat."* 🚀
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
 
 </div>
