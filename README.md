@@ -1,236 +1,216 @@
-<h1 align="center">Hi 👋, I'm Veeresh Pasare</h1>
+# Hi 👋, I'm Veeresh Pasare
 
-<h3 align="center">
-Full Stack Developer • React • Node.js • MongoDB • Java
-</h3>
+<h3 align="center">AI Engineer | Generative AI | RAG | Python | FastAPI</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+MongoDB;Java+Developer+%26+DSA+Learner;Open+Source+Contributor;Building+Projects+That+Solve+Real+Problems+🚀" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=750&lines=Building+AI-Powered+Applications;Generative+AI+%26+LLM+Engineering;Developing+Advanced+RAG+Systems;Python+%7C+FastAPI+%7C+PostgreSQL;Turning+Ideas+Into+Working+Solutions+🚀" alt="Typing SVG" />
 </p>
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-🎓 B.Tech Graduate in Artificial Intelligence & Data Science.
+🎓 2026 B.Tech Graduate in Artificial Intelligence & Data Science.
 
-💻 Full Stack Developer with a passion for building scalable, responsive, and user-friendly web applications.
+🤖 AI Engineer focused on building practical applications using Generative AI and Large Language Models.
 
-🌱 Currently expanding my expertise in:
+🔍 Experienced in developing RAG-based systems, semantic search, hybrid retrieval, embeddings, and AI-powered applications.
 
-- Advanced React
-- Node.js & Express.js
-- MongoDB
-- REST APIs
-- System Design
-- Data Structures & Algorithms using Java
+💻 Strong foundation in backend development, database management, and full-stack application development.
 
-🚀 Actively seeking **Software Developer / Full Stack Developer** opportunities.
+⚙️ Interested in designing scalable AI applications that solve real-world problems.
 
-🤝 Open to collaborating on Open Source Projects and innovative web applications.
+🚀 Open to **AI Engineer / Generative AI Engineer** opportunities.
 
 📍 India
 
-📧 **Email:** **pasareveeresh0908@gmail.com**
+📧 **Email:** pasareveeresh0908@gmail.com
 
 ---
 
-# 🛠️ Tech Stack
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,bootstrap" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-</p>
+## 🛠️ Tech Stack
 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,javascript" />
+  <img src="https://skillicons.dev/icons?i=python,java,javascript" />
+</p>
+
+### AI & Generative AI
+
+- Retrieval-Augmented Generation (RAG)
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Text Embeddings
+- Semantic Search
+- Hybrid Search
+- Reciprocal Rank Fusion (RRF)
+- Cross-Encoder Reranking
+- Retrieval Evaluation and Optimization
+- ChromaDB
+- pgvector
+- Ollama
+- Groq
+- Hugging Face
+
+### Backend & Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,postgres,mongodb,mysql,redis" />
+</p>
+
+- SQLAlchemy
+- Alembic
+- REST APIs
+- PostgreSQL
+- Vector Databases
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,bootstrap" />
 </p>
 
 ### Tools & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,npm" />
 </p>
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-## 🏢 Employee Management System
+### 🚨 IncidentIQ – AI-Powered Cloud Incident Intelligence Platform
 
-A role-based employee management platform built with React.
+An AI-powered cloud incident troubleshooting assistant that helps developers investigate infrastructure issues using an advanced Retrieval-Augmented Generation (RAG) pipeline.
 
-### Features
+**Key Features**
 
-- Admin & Employee Dashboards
-- Authentication
-- Task Assignment & Tracking
-- LocalStorage Persistence
-- Responsive UI
-
-**Tech Stack**
-
-`React` • `JavaScript` • `Tailwind CSS`
-
-🔗 Repository:
-**https://github.com/Veereshp984/Employee-management-system**
-
----
-
-## 🏦 Bank Transaction System
-
-A secure banking backend built with Node.js, Express.js, and MongoDB.
-
-### Features
-
-- JWT Authentication
-- Account Management
-- Deposit & Withdrawal
-- Fund Transfer
-- Transaction History
-- RESTful APIs
+- Ingests and processes technical documentation
+- Generates embeddings locally using Ollama
+- Stores embeddings in PostgreSQL using pgvector
+- Hybrid search combining vector and keyword retrieval
+- Reciprocal Rank Fusion (RRF) for result fusion
+- Cross-Encoder reranking for improved retrieval relevance
+- Groq-powered LLM answer generation
+- Evidence validation and source citations
+- Fallback responses when sufficient evidence is unavailable
 
 **Tech Stack**
 
-`Node.js` • `Express.js` • `MongoDB`
+`Python` • `FastAPI` • `PostgreSQL` • `pgvector` • `Ollama` • `Groq` • `SQLAlchemy` • `Streamlit`
 
-🔗 Repository:
-**https://github.com/Veereshp984/Bank-transaction-System**
+🔗 **GitHub Repository:** Coming Soon
 
 ---
 
-## 📚 Learning Management System (LMS)
+### 🤖 Codebase Q&A Bot
 
-A MERN-based platform for online learning.
+An AI-powered developer assistant that allows developers to connect GitHub repositories and ask questions about their codebase using natural language.
 
-### Features
+**Key Features**
 
-- User Authentication
-- Course Dashboard
-- Video Learning
-- Progress Tracking
-- Prerequisite-Based Course Flow
+- GitHub repository cloning and ingestion
+- Code and documentation processing
+- Language-aware chunking
+- Hugging Face embedding generation
+- ChromaDB vector storage
+- Semantic retrieval of relevant code snippets
+- Context-aware LLM responses using Groq
+- Source-grounded answers based on repository content
 
 **Tech Stack**
 
-`React` • `Node.js` • `Express.js` • `MongoDB`
+`Python` • `RAG` • `ChromaDB` • `Hugging Face` • `Groq` • `Streamlit`
 
-🔗 Repository:
-**https://github.com/Veereshp984/LMS**
+🔗 [GitHub Repository](https://github.com/Veereshp984/codebase-qa-bot)
 
 ---
 
-## 💻 macOS Portfolio
+### ⚡ ChargeFlow – EV Charging Management Platform
 
-A macOS-inspired interactive portfolio experience.
+An EV charging platform that helps users discover charging stations, book chargers, manage queues, and plan routes.
 
-### Features
+**Key Features**
 
-- Interactive Desktop
-- Draggable Windows
-- Dock Navigation
-- Resume Viewer
-- Spotify Window
-- Project Showcase
+- Nearby charging station discovery
+- Charger booking and queue management
+- Route planning
+- AI-powered chatbot
 
 **Tech Stack**
 
-`React` • `Vite` • `CSS`
+`React` • `FastAPI` • `Python` • `PostgreSQL` • `SQLAlchemy`
 
-🔗 Repository:
-**https://github.com/Veereshp984/Mac-Os-project**
+🔗 [GitHub Repository](https://github.com/Veereshp984/ChargeFlow-EV-Charging-Management-Platform)
 
 ---
 
-## 💼 Job Notification Tracker
+### 📧 Email Scheduler
 
-A full-stack application to organize and monitor job applications.
+A backend application that schedules and processes emails asynchronously using background job queues.
 
-### Features
+**Key Features**
 
-- Save Job Opportunities
-- Application Tracking
-- Company Management
-- Dashboard
+- Email scheduling
+- Background job processing
+- Redis-based job queue
+- Worker-based email delivery
 
 **Tech Stack**
 
-`React` • `Node.js` • `MongoDB`
+`Node.js` • `Express.js` • `PostgreSQL` • `Redis` • `BullMQ` • `Nodemailer`
 
-🔗 Repository:
-**https://github.com/Veereshp984/Job-Notification-Tracker**
+🔗 [GitHub Repository](https://github.com/Veereshp984/Email-scheduler)
 
 ---
 
-## 🎬 CinePeek
+### 🧪 QA Automation Framework
 
-A movie discovery application powered by a movie API.
+An automation testing framework built using Selenium and Pytest.
 
-### Features
+**Key Features**
 
-- Movie Search
-- Movie Details
-- Ratings
-- Responsive Design
+- Page Object Model (POM)
+- Reusable page classes
+- Test organization using Pytest
+- Automated browser interactions
 
 **Tech Stack**
 
-`React` • `Movie API`
+`Python` • `Selenium` • `Pytest`
 
-🔗 Repository:
-**https://github.com/Veereshp984/CinePeek**
-
----
-
-# 📖 Currently Learning
-
-- Advanced React Patterns
-- Backend Architecture
-- Authentication & Authorization
-- MongoDB Aggregation Pipeline
-- REST API Design
-- System Design
-- Java DSA
+🔗 [GitHub Repository](https://github.com/Veereshp984/qa-automation-framework)
 
 ---
 
-# 🤝 Open Source
+## 🤝 Open Source & Collaboration
 
-I'm actively looking to contribute to open-source projects, collaborate with developers, and build impactful software while continuously improving my Full Stack Development skills.
+I'm interested in contributing to open-source projects, collaborating with developers, and building practical AI-powered applications that solve real-world problems.
 
 ---
 
-# 🌐 Connect With Me
+## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://github.com/Veereshp984">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://www.linkedin.com/in/veeresh-pasare">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="mailto:pasareveeresh0908@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" />
-</a>
+  <a href="https://github.com/Veereshp984">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/veeresh-pasare">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  <a href="mailto:pasareveeresh0908@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
 </p>
 
 ---
 
-<div align="center">
+<p align="center">
+  <b>Building intelligent applications that solve real-world problems. 🚀</b>
+</p>
 
-### 💡 Building software that solves real-world problems.
-
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
-
-</div>
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+</p>
