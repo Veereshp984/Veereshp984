@@ -1,71 +1,75 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<!-- ════════════════════════════ HERO ════════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=220&section=header&text=Veeresh%20Pasare&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20RAG%20Systems&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Veeresh Pasare banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:2563EB,100:7C3AED&height=250&section=header&text=Veeresh%20Pasare&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Generative%20AI%20%C2%B7%20RAG&descSize=20&descAlignY=58&animation=twinkling" width="100%" alt="Veeresh Pasare - AI Engineer" />
 
 <a href="https://github.com/Veereshp984">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=3200&pause=900&color=60A5FA&center=true&vCenter=true&width=700&height=45&lines=I+build+production-minded+RAG+pipelines;Hybrid+search+%2B+reranking+%2B+grounded+answers;Python+%7C+FastAPI+%7C+PostgreSQL+%7C+pgvector;Open+to+AI+%2F+GenAI+Engineer+roles+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=20&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=480&height=45&lines=I+build+RAG+systems+that+cite+their+sources;Hybrid+search+%2B+reranking+%2B+grounded+answers;Python+%7C+FastAPI+%7C+PostgreSQL+%7C+pgvector;Open+to+AI+%2F+GenAI+Engineer+roles+%F0%9F%9A%80" alt="Typing animation" />
 </a>
 
 <br/>
 
-<a href="mailto:pasareveeresh0908@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/veeresh-pasare"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/Veereshp984?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<img src="https://img.shields.io/badge/Status-Open%20to%20work-22C55E?style=for-the-badge" alt="Open to work" />
+![Open to work](https://img.shields.io/badge/%E2%97%8F%20OPEN%20TO%20WORK-22C55E?style=for-the-badge&labelColor=0F172A)
+![Location](https://img.shields.io/badge/%F0%9F%93%8D%20India-2563EB?style=for-the-badge&labelColor=0F172A)
+![Degree](https://img.shields.io/badge/B.Tech%20AI%20%26%20DS%20'26-7C3AED?style=for-the-badge&labelColor=0F172A)
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pasareveeresh0908@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/veeresh-pasare)
+[![GitHub](https://img.shields.io/badge/Repos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Veereshp984?tab=repositories)
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:7C3AED&height=3" width="100%" alt="" />
 
-<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
-## 👋 About Me
+<!-- ════════════════════════════ ABOUT ════════════════════════════ -->
+<h2 align="center">⚡ Who I Am</h2>
 
-I'm a **2026 B.Tech graduate in Artificial Intelligence & Data Science** who builds practical applications on top of LLMs. My focus is the part of GenAI that decides whether a product is actually useful: **retrieval quality**. I care about getting the right context to the model, grounding answers in evidence, and failing gracefully when the evidence isn't there.
+<p align="center">
+  <i>I care about the part of GenAI that decides whether a product is actually useful:<br/>
+  <b>getting the right context to the model, and knowing when not to answer.</b></i>
+</p>
 
-```python
-class VeereshPasare:
-    role      = "AI Engineer / Generative AI Engineer"
-    location  = "India 📍"
-    focus     = ["RAG", "Hybrid Retrieval", "LLM Apps", "Backend APIs"]
-    stack     = ["Python", "FastAPI", "PostgreSQL", "pgvector", "React"]
-    currently = "Improving retrieval accuracy & evaluation in RAG pipelines"
-    open_to   = "Full-time AI Engineer / GenAI Engineer roles"
+```text
+┌─ veeresh@portfolio ─────────────────┐
+│ role      AI / GenAI Engineer       │
+│ focus     RAG · Hybrid Retrieval    │
+│ backend   FastAPI · PostgreSQL      │
+│ vector    pgvector · ChromaDB       │
+│ llm       Groq · Ollama · HF        │
+│ status    ● open to opportunities   │
+└─────────────────────────────────────┘
 ```
 
-<br/>
+2026 B.Tech graduate in **Artificial Intelligence & Data Science**, building LLM applications backed by solid retrieval, clean APIs and real databases.
 
-<!-- ═══════════════════════════ FOCUS ═══════════════════════════ -->
-## 🎯 What I Do
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:2563EB&height=3" width="100%" alt="" />
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🔍 Retrieval & RAG</h3>
-      Embeddings, hybrid search (vector + keyword), Reciprocal Rank Fusion, cross-encoder reranking, and retrieval evaluation.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🤖 LLM Applications</h3>
-      Prompt engineering, grounded generation with citations, evidence validation, and safe fallbacks when context is insufficient.
-    </td>
-    <td width="33%" valign="top">
-      <h3>⚙️ Backend & Data</h3>
-      REST APIs with FastAPI, PostgreSQL schemas and migrations, vector databases, background workers and queues.
-    </td>
-  </tr>
-</table>
+<!-- ════════════════════════════ WHAT I DO ════════════════════════════ -->
+<h2 align="center">🎯 What I Do</h2>
 
-<br/>
+> ### 🔍 Retrieval & RAG
+> Embeddings, hybrid search (vector + keyword), Reciprocal Rank Fusion, cross-encoder reranking and retrieval evaluation.
 
-<!-- ═══════════════════════════ FEATURED ═══════════════════════════ -->
-## 🚀 Featured Project
+> ### 🤖 LLM Applications
+> Prompt engineering, grounded generation with citations, evidence validation and safe fallbacks.
 
-### 🚨 IncidentIQ: AI-Powered Cloud Incident Intelligence
+> ### ⚙️ Backend & Data
+> FastAPI services, PostgreSQL schemas and migrations, vector databases, queues and background workers.
 
-> An AI troubleshooting assistant that helps developers investigate infrastructure incidents by retrieving evidence from technical documentation and answering **only** when the evidence supports it.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:7C3AED&height=3" width="100%" alt="" />
+
+<!-- ════════════════════════════ FEATURED ════════════════════════════ -->
+<h2 align="center">🚀 Featured Project</h2>
+
+<h3 align="center">🚨 IncidentIQ</h3>
+<p align="center"><b>AI-powered cloud incident intelligence</b></p>
+
+<p align="center">
+  <i>Investigates infrastructure incidents by retrieving evidence from technical docs,<br/>and answers <b>only</b> when the evidence supports it.</i>
+</p>
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Technical Docs"] --> B["Chunk and Embed (Ollama)"]
     B --> C[("PostgreSQL + pgvector")]
     Q["Incident Query"] --> D["Vector Search"]
@@ -78,122 +82,185 @@ flowchart LR
     G --> H{"Enough evidence?"}
     H -->|Yes| I["Groq LLM: Answer + Citations"]
     H -->|No| J["Safe Fallback Response"]
+    classDef good fill:#16a34a,stroke:#16a34a,color:#ffffff
+    classDef warn fill:#d97706,stroke:#d97706,color:#ffffff
+    class I good
+    class J warn
 ```
 
-| | |
-|---|---|
-| **Retrieval** | Hybrid search (pgvector + keyword) fused with RRF, then re-scored by a cross-encoder |
-| **Generation** | Groq-hosted LLM with source citations |
-| **Reliability** | Evidence validation and fallback responses when context is insufficient |
-| **Embeddings** | Generated locally with Ollama |
-| **Stack** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
-| **Repo** | 🔒 Coming soon |
+- 🔎 **Hybrid retrieval:** pgvector similarity + keyword search, fused with RRF
+- 🎯 **Reranking:** cross-encoder re-scores candidates for relevance
+- 📎 **Grounded answers:** source citations on every response
+- 🛡️ **Reliability:** evidence validation, with a fallback when context is thin
+- 🏠 **Local embeddings:** generated with Ollama
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square" alt="pgvector" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
+
+<p align="center"><img src="https://img.shields.io/badge/Repository-Coming%20Soon-6B7280?style=for-the-badge&logo=github&logoColor=white" alt="Repository coming soon" /></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:2563EB&height=3" width="100%" alt="" />
+
+<!-- ════════════════════════════ PROJECTS ════════════════════════════ -->
+<h2 align="center">🧩 More Projects</h2>
+
+<p align="center"><sub>Tap a project to expand</sub></p>
+
+<details>
+<summary><b>🤖 Codebase Q&A Bot</b> · <i>Ask questions about any GitHub repo</i></summary>
 
 <br/>
 
-<!-- ═══════════════════════════ MORE PROJECTS ═══════════════════════════ -->
-## 🧩 More Projects
+Connect a GitHub repository and ask about it in natural language. Answers are grounded in the actual code.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Veereshp984/codebase-qa-bot">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Veereshp984&repo=codebase-qa-bot&theme=tokyonight&hide_border=true" alt="Codebase Q&A Bot" />
-      </a>
-      <b>🤖 Codebase Q&A Bot</b><br/>
-      Connect a GitHub repo and ask questions about it in natural language. Language-aware chunking, Hugging Face embeddings, ChromaDB retrieval, and source-grounded answers from Groq.<br/><br/>
-      <sub><code>Python</code> · <code>RAG</code> · <code>ChromaDB</code> · <code>Hugging Face</code> · <code>Groq</code> · <code>Streamlit</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Veereshp984/ChargeFlow-EV-Charging-Management-Platform">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Veereshp984&repo=ChargeFlow-EV-Charging-Management-Platform&theme=tokyonight&hide_border=true" alt="ChargeFlow" />
-      </a>
-      <b>⚡ ChargeFlow</b><br/>
-      EV charging platform to discover nearby stations, book chargers, manage queues, and plan routes, with an AI chatbot assistant.<br/><br/>
-      <sub><code>React</code> · <code>FastAPI</code> · <code>Python</code> · <code>PostgreSQL</code> · <code>SQLAlchemy</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Veereshp984/Email-scheduler">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Veereshp984&repo=Email-scheduler&theme=tokyonight&hide_border=true" alt="Email Scheduler" />
-      </a>
-      <b>📧 Email Scheduler</b><br/>
-      Backend service that schedules emails and delivers them asynchronously through a Redis-backed job queue with dedicated workers.<br/><br/>
-      <sub><code>Node.js</code> · <code>Express</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>BullMQ</code> · <code>Nodemailer</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Veereshp984/qa-automation-framework">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Veereshp984&repo=qa-automation-framework&theme=tokyonight&hide_border=true" alt="QA Automation Framework" />
-      </a>
-      <b>🧪 QA Automation Framework</b><br/>
-      Selenium + Pytest test framework built on the Page Object Model with reusable page classes and organized test suites.<br/><br/>
-      <sub><code>Python</code> · <code>Selenium</code> · <code>Pytest</code></sub>
-    </td>
-  </tr>
-</table>
+- Repository cloning and ingestion
+- Language-aware chunking of code and docs
+- Hugging Face embeddings stored in ChromaDB
+- Semantic retrieval of relevant snippets
+- Context-aware answers from Groq with sources
+
+`Python` `RAG` `ChromaDB` `Hugging Face` `Groq` `Streamlit`
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Veereshp984/codebase-qa-bot)
+
+</details>
+
+<details>
+<summary><b>⚡ ChargeFlow</b> · <i>EV charging management platform</i></summary>
 
 <br/>
 
-<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
-## 🛠️ Tech Stack
+Helps drivers find chargers, book them and plan trips.
 
-**Languages**
+- Nearby charging station discovery
+- Charger booking and queue management
+- Route planning
+- AI-powered chatbot
 
-<img src="https://skillicons.dev/icons?i=python,java,js" alt="Languages" />
+`React` `FastAPI` `Python` `PostgreSQL` `SQLAlchemy`
 
-**AI / GenAI**
+[![View Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Veereshp984/ChargeFlow-EV-Charging-Management-Platform)
 
-![RAG](https://img.shields.io/badge/RAG-2563EB?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-0EA5E9?style=for-the-badge)
-![Embeddings](https://img.shields.io/badge/Embeddings-10B981?style=for-the-badge)
-![Hybrid Search](https://img.shields.io/badge/Hybrid%20Search-F59E0B?style=for-the-badge)
-![RRF](https://img.shields.io/badge/RRF-EF4444?style=for-the-badge)
-![Cross--Encoder Reranking](https://img.shields.io/badge/Cross--Encoder%20Reranking-EC4899?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
-![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+</details>
 
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,postgres,mongodb,mysql,redis" alt="Backend" />
-
-`SQLAlchemy` · `Alembic` · `REST APIs` · `Vector Databases` · `BullMQ`
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,bootstrap" alt="Frontend" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,npm" alt="Tools" />
+<details>
+<summary><b>📧 Email Scheduler</b> · <i>Async email delivery with job queues</i></summary>
 
 <br/>
 
-<!-- ═══════════════════════════ OPEN SOURCE ═══════════════════════════ -->
-## 🤝 Open Source & Collaboration
+Backend service that schedules emails and sends them in the background.
 
-I'm looking to contribute to open-source projects in the **LLM tooling, RAG, and developer-productivity** space. If you're building something in that area, or want a hand with a retrieval pipeline, I'd love to chat.
+- Email scheduling
+- Redis-backed job queue
+- Worker-based delivery
+
+`Node.js` `Express` `PostgreSQL` `Redis` `BullMQ` `Nodemailer`
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Veereshp984/Email-scheduler)
+
+</details>
+
+<details>
+<summary><b>🧪 QA Automation Framework</b> · <i>Selenium + Pytest, Page Object Model</i></summary>
 
 <br/>
 
-<!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
-## 📫 Let's Connect
+Browser automation framework with reusable page classes and organised test suites.
+
+- Page Object Model (POM)
+- Reusable page classes
+- Pytest test organisation
+- Automated browser interactions
+
+`Python` `Selenium` `Pytest`
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Veereshp984/qa-automation-framework)
+
+</details>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:7C3AED&height=3" width="100%" alt="" />
+
+<!-- ════════════════════════════ TECH STACK ════════════════════════════ -->
+<h2 align="center">🛠️ Tech Stack</h2>
 
 <div align="center">
 
-I'm actively looking for **AI Engineer / Generative AI Engineer** opportunities.
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,java,js&perline=8" alt="Languages" />
 
-<a href="mailto:pasareveeresh0908@gmail.com"><img src="https://img.shields.io/badge/pasareveeresh0908%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/veeresh-pasare"><img src="https://img.shields.io/badge/veeresh--pasare-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+**Backend & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,postgres,mongodb,mysql,redis&perline=8" alt="Backend and databases" />
 
-<br/><br/>
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,bootstrap&perline=8" alt="Frontend" />
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,npm&perline=8" alt="Tools" />
+
+**AI & GenAI**<br/>
+<img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge" alt="LLMs" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-0EA5E9?style=for-the-badge" alt="Prompt Engineering" />
+<img src="https://img.shields.io/badge/Embeddings-10B981?style=for-the-badge" alt="Embeddings" />
+<img src="https://img.shields.io/badge/Semantic%20Search-F59E0B?style=for-the-badge" alt="Semantic Search" />
+<img src="https://img.shields.io/badge/Hybrid%20Search-EF4444?style=for-the-badge" alt="Hybrid Search" />
+<img src="https://img.shields.io/badge/RRF-EC4899?style=for-the-badge" alt="RRF" />
+<img src="https://img.shields.io/badge/Cross--Encoder%20Reranking-8B5CF6?style=for-the-badge" alt="Cross-Encoder Reranking" />
+<img src="https://img.shields.io/badge/Retrieval%20Evaluation-14B8A6?style=for-the-badge" alt="Retrieval Evaluation" />
+<img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge" alt="pgvector" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge" alt="Ollama" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:2563EB&height=3" width="100%" alt="" />
+
+<!-- ════════════════════════════ PRINCIPLES ════════════════════════════ -->
+<h2 align="center">🧠 How I Build AI Features</h2>
+
+1. **Retrieval first.** A model can only be as good as the context it receives.
+2. **Combine signals.** Vector and keyword search catch different things; fuse them, then rerank.
+3. **Show your sources.** Every answer should point back to evidence.
+4. **Know when to stop.** If the evidence isn't there, say so instead of guessing.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:7C3AED&height=3" width="100%" alt="" />
+
+<!-- ════════════════════════════ OPEN SOURCE ════════════════════════════ -->
+<h2 align="center">🤝 Open Source</h2>
+
+<p align="center">
+  Interested in contributing to projects in <b>LLM tooling, RAG and developer productivity</b>.<br/>
+  Building something similar? Let's talk.
+</p>
+
+<!-- ════════════════════════════ CONTACT ════════════════════════════ -->
+<div align="center">
+
+<h2>📫 Let's Connect</h2>
+
+I'm looking for **AI Engineer / Generative AI Engineer** roles.
+
+[![Email](https://img.shields.io/badge/pasareveeresh0908%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pasareveeresh0908@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/veeresh--pasare-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/veeresh-pasare)
+
+<br/>
 
 <i>Building intelligent applications that solve real-world problems. 🚀</i>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:0F172A&height=120&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:0F172A&height=130&section=footer" width="100%" alt="" />
 
 </div>
