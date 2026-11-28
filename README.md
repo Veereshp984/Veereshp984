@@ -66,18 +66,18 @@ class VeereshPasare:
 
 ```mermaid
 flowchart LR
-    A[📄 Technical Docs] --> B[Chunk + Embed<br/>Ollama]
-    B --> C[(PostgreSQL<br/>pgvector)]
-    Q[❓ Incident Query] --> D[Vector Search]
-    Q --> E[Keyword Search]
+    A["Technical Docs"] --> B["Chunk and Embed (Ollama)"]
+    B --> C[("PostgreSQL + pgvector")]
+    Q["Incident Query"] --> D["Vector Search"]
+    Q --> E["Keyword Search"]
     C --> D
     C --> E
-    D --> F[Reciprocal Rank Fusion]
+    D --> F["Reciprocal Rank Fusion"]
     E --> F
-    F --> G[Cross-Encoder<br/>Reranker]
-    G --> H{Enough<br/>evidence?}
-    H -- Yes --> I[Groq LLM<br/>Answer + Citations]
-    H -- No --> J[Safe Fallback<br/>Response]
+    F --> G["Cross-Encoder Reranker"]
+    G --> H{"Enough evidence?"}
+    H -->|Yes| I["Groq LLM: Answer + Citations"]
+    H -->|No| J["Safe Fallback Response"]
 ```
 
 | | |
@@ -173,20 +173,6 @@ flowchart LR
 
 <br/>
 
-<!-- ═══════════════════════════ GITHUB STATS ═══════════════════════════ -->
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Veereshp984&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Veereshp984&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Veereshp984&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
-<br/>
-
 <!-- ═══════════════════════════ OPEN SOURCE ═══════════════════════════ -->
 ## 🤝 Open Source & Collaboration
 
@@ -205,10 +191,6 @@ I'm actively looking for **AI Engineer / Generative AI Engineer** opportunities.
 <a href="https://www.linkedin.com/in/veeresh-pasare"><img src="https://img.shields.io/badge/veeresh--pasare-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Veereshp984&label=Profile%20views&color=2563EB&style=flat-square" alt="Profile views" />
-
-<br/>
 
 <i>Building intelligent applications that solve real-world problems. 🚀</i>
 
